@@ -78,6 +78,7 @@ function openProfile(member, role, project) {
   if (supervisor) field(supervisor.label, supervisor.name, supervisor.url);
   if (project) {
     field('Project affiliation', 'Under the ' + project.affiliation);
+    if (project.affiliation.startsWith('ANRF ')) field('Funding agency', 'Anusandhan National Research Foundation (ANRF)');
     if (member.research && project.theme !== member.research) field('Research theme', project.theme);
     field('Funded project', project.title, project.url);
   }
@@ -121,7 +122,7 @@ function render({members, projects}) {
       add(info, 'strong', member.name);
       if (!compact) {
         add(info, 'span', role, 'role');
-        const intro = id === 'staff' ? project?.title
+        const intro = id === 'staff' ? (project?.shortTitle ?? project?.title)
           : id === 'doctoral' ? member.keywords || member.research
           : member.affiliation || (id !== 'lifetime' && member.research);
         if (intro) add(info, 'span', intro);
