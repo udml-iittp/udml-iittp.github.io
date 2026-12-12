@@ -150,8 +150,8 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.035em; }
   .identity { font-size: clamp(.9rem, 4vw, 1.1rem); gap: .55rem; }
   .identity img { width: 3rem; }
   .identity small { font-size: .65rem; margin-top: .25rem; }
-  nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
-  nav a { text-align: center; font-size: .85rem; padding-block: .65rem; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 0 1rem; }
+  nav a { white-space: nowrap; text-align: center; font-size: .85rem; padding-block: .65rem; }
   .survey :is(.row, .row-3) { grid-template-columns: 1fr; }
   .survey .card { padding: .75rem; }
   .survey .mode-tabs { flex-wrap: wrap; }
@@ -265,7 +265,7 @@ html:has(#profile[open]) { overflow: hidden; }
 #profile dt { font-weight: 620; margin-top: .8rem; color: var(--ink); }
 #profile dd { margin: 0; }
 .external { display: inline-block; margin-right: 1rem; }
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: .65rem; text-align: center; }
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: .65rem; text-align: center; }
 .gallery small { color: var(--muted); font-size: .77rem; }
 
 @media (max-width: 56rem) {
@@ -282,3 +282,21 @@ html:has(#profile[open]) { overflow: hidden; }
   #lifetime strong { font-size: 1.05rem; }
 }
 #profile .gallery img { object-fit: contain; }
+
+/* Lab Life */
+.article.life { max-width: 64rem; }
+.life h1 { margin-bottom: .6rem; }
+.life .motto { color: var(--muted); font-size: 1.15em; }
+.life section { border-top: 1px solid var(--line); margin-top: 2.5rem; }
+.life h2 { margin-top: 1.75rem; }
+.life section p { max-width: 72ch; }
+.album { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.album figure { margin: 0; }
+.album figcaption { font-size: .97rem; font-weight: 560; margin-top: .65rem; }
+.album a, .album img { display: block; width: 100%; }
+.album img { height: auto; }
+.trip { margin-top: 1.25rem; grid-template-columns: 1fr 1.06fr; align-items: center; }
+.trip a:first-child { grid-row: span 2; }
+@media (max-width: 42rem) {
+  .album { grid-template-columns: 1fr; }
+}
