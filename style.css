@@ -284,19 +284,48 @@ html:has(#profile[open]) { overflow: hidden; }
 #profile .gallery img { object-fit: contain; }
 
 /* Lab Life */
-.article.life { max-width: 64rem; }
+.article.life { max-width: 56rem; }
 .life h1 { margin-bottom: .6rem; }
 .life .motto { color: var(--muted); font-size: 1.15em; }
 .life section { border-top: 1px solid var(--line); margin-top: 2.5rem; }
 .life h2 { margin-top: 1.75rem; }
 .life section p { max-width: 72ch; }
-.album { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-.album figure { margin: 0; }
-.album figcaption { font-size: .97rem; font-weight: 560; margin-top: .65rem; }
-.album a, .album img { display: block; width: 100%; }
-.album img { height: auto; }
-.trip { margin-top: 1.25rem; grid-template-columns: 1fr 1.06fr; align-items: center; }
-.trip a:first-child { grid-row: span 2; }
-@media (max-width: 42rem) {
-  .album { grid-template-columns: 1fr; }
+.album {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: clamp(.6rem, 1.5vw, 1rem);
 }
+.album figure { margin: 0; }
+.album figcaption { font-size: .94rem; font-weight: 560; margin-top: .5rem; }
+.album a { display: block; position: relative; cursor: zoom-in; }
+.album a::after {
+  content: '+' / '';
+  position: absolute;
+  right: .4rem;
+  bottom: .4rem;
+  background: #202124bf;
+  color: white;
+  font: 1.2rem/1.6rem system-ui;
+  width: 1.6rem;
+  text-align: center;
+}
+.album a:is(:hover, :focus-visible)::after { background: var(--link); }
+.album img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.album figure img { aspect-ratio: 4/3; }
+.album img[src*="TRB2"] { object-position: center 75%; }
+.album img[src*="RaajHU5"] { object-position: 70% center; }
+@media (max-width: 42rem) {
+  .album { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .album > a:last-child:nth-child(odd) { grid-column: span 2; }
+  .album > a:last-child:nth-child(odd) img { aspect-ratio: 2; }
+}
+html:has(#viewer[open]) { overflow: hidden; }
+#viewer { background: var(--ink); color: white; border: none; padding: 0; max-width: 96vw; max-height: 96dvh; }
+#viewer::backdrop { background: rgb(10 11 13 / 85%); }
+#viewer img { display: block; width: min(94vw, 80rem); height: 78dvh; object-fit: contain; }
+.photo-controls { display: flex; align-items: center; gap: .5rem; padding: .4rem; }
+.photo-controls span { min-width: 5rem; text-align: center; }
+.photo-controls form { margin-left: auto; }
+.photo-controls button { width: 44px; height: 44px; border: 0; background: transparent; color: white; font-size: 1.5rem; cursor: pointer; }
+.photo-controls button:hover { background: var(--link); }

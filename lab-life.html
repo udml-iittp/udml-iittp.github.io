@@ -42,9 +42,31 @@ layout: none
           <figcaption>Graduation party for the MPP Class of 2026</figcaption>
         </figure>
         <figure>
-          <a href="lab-life/ll2.webp?v={{ site.github.build_revision }}"><img src="lab-life/ll2.webp?v={{ site.github.build_revision }}" width="1280" height="960" alt="The lab gathered around the sofa"></a>
+          <a href="lab-life/hana5.webp?v={{ site.github.build_revision }}"><img src="lab-life/hana5.webp?v={{ site.github.build_revision }}" width="1280" height="960" alt="Lab members gathered for a group photo at the home party"></a>
           <figcaption>Lab party at home</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Vijaya at the 2026 TRB Annual Meeting</h2>
+      <p>Vijaya Padmakar V presented his paper at the 2026 Annual Meeting of the Transportation Research Board (TRB) in Washington, D.C.</p>
+      <div class="album">
+        <a href="lab-life/vijayaTRB3.webp?v={{ site.github.build_revision }}"><img src="lab-life/vijayaTRB3.webp?v={{ site.github.build_revision }}" width="1280" height="960" loading="lazy" alt="Three attendees by the TRB sign in the convention centre"></a>
+        <a href="lab-life/vijayaTRB1.webp?v={{ site.github.build_revision }}"><img src="lab-life/vijayaTRB1.webp?v={{ site.github.build_revision }}" width="1245" height="1280" loading="lazy" alt="Four conference attendees wearing their meeting badges"></a>
+
+        <a href="lab-life/vijayaTRB2.webp?v={{ site.github.build_revision }}"><img src="lab-life/vijayaTRB2.webp?v={{ site.github.build_revision }}" width="901" height="1280" loading="lazy" alt="Group photo at the Washington Monument"></a>
+        <a href="lab-life/vijayaTRB4.webp?v={{ site.github.build_revision }}"><img src="lab-life/vijayaTRB4.webp?v={{ site.github.build_revision }}" width="1354" height="1600" loading="lazy" alt="Street crossing in Washington, D.C., with the Washington Monument in the distance"></a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Raaj at CTRG 2025</h2>
+      <p>Raajkamal G presented his paper at the 8th Conference of the Transportation Research Group of India (CTRG 2025), held at the Indian Institute of Technology Guwahati.</p>
+      <div class="album">
+        <a href="lab-life/RaajCTRG1.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajCTRG1.webp?v={{ site.github.build_revision }}" width="1200" height="1600" loading="lazy" alt="Raaj discussing his poster with a conference attendee"></a>
+        <a href="lab-life/RaajCTRG2.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajCTRG2.webp?v={{ site.github.build_revision }}" width="1200" height="1600" loading="lazy" alt="Raaj beside his research poster on accessibility in public buildings"></a>
+        <a href="lab-life/RaajCTRG3.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajCTRG3.webp?v={{ site.github.build_revision }}" width="1600" height="1200" loading="lazy" alt="Conference participants in front of the illuminated IITG sign"></a>
       </div>
     </section>
 
@@ -56,8 +78,7 @@ layout: none
       <div class="album">
         <a href="lab-life/RaajHU1.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajHU1.webp?v={{ site.github.build_revision }}" width="1280" height="773" loading="lazy" alt="Group photograph among the trees during the Hiroshima visit"></a>
         <a href="lab-life/RaajHU2.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajHU2.webp?v={{ site.github.build_revision }}" width="1399" height="918" loading="lazy" alt="Programme participants holding their certificates"></a>
-      </div>
-      <div class="album trip">
+
         <a href="lab-life/RaajHU4.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajHU4.webp?v={{ site.github.build_revision }}" width="1200" height="1600" loading="lazy" alt="Raaj at a restaurant with a plate of food"></a>
         <a href="lab-life/RaajHU5.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajHU5.webp?v={{ site.github.build_revision }}" width="1280" height="844" loading="lazy" alt="Raaj by the river in Hiroshima with the Atomic Bomb Dome in the background"></a>
         <a href="lab-life/RaajHU3.webp?v={{ site.github.build_revision }}"><img src="lab-life/RaajHU3.webp?v={{ site.github.build_revision }}" width="1600" height="900" loading="lazy" alt="A toast over drinks in Hiroshima"></a>
@@ -65,11 +86,24 @@ layout: none
     </section>
   </main>
 
+  <dialog id="viewer" aria-label="Lab Life photo viewer">
+    <div class="photo-frame">
+      <img alt="">
+      <div class="photo-controls">
+        <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+        <span aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next photo">→</button>
+        <form method="dialog"><button autofocus aria-label="Close viewer">×</button></form>
+      </div>
+    </div>
+  </dialog>
+  <script defer src="lab-life.js?v={{ site.github.build_revision }}"></script>
+
   <footer>
     <div class="wrap">
       <strong>&copy; 2025 Urban Dynamics and Mobility Lab, IIT Tirupati</strong>
       <a href="#top">Back to top ↑</a>
-    </section>
+    </div>
   </footer>
 </body>
 </html>
