@@ -69,7 +69,7 @@ function openProfile(member, role, project) {
   }
   field('Breed', member.breed);
   field('PhD title', member.phdTitle);
-  field('Research interests', member.research);
+  if (!member.phdTitle) field('Research interests', member.research);
   field('Methodological expertise', member.methods);
   field('Enrolment', member.enrolment);
   field('Graduation', member.graduation && 'MPP ' + member.graduation);
