@@ -126,9 +126,11 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.035em; }
 .notice p:first-of-type { font-weight: 620; margin-bottom: .5rem; }
 .notice p:last-child { margin-bottom: 0; }
 .resource-card .tag { color: var(--link); font-size: .85rem; letter-spacing: normal; }
-.resource-card a, .publication a { font-weight: 600; }
+.resource-card a, .pub-list a { font-weight: 600; }
 .pub-list { list-style: none; padding: 0; }
-.pub-venue { font-weight: 600; }
+.pub-note { display: block; margin-top: .4rem; color: var(--muted); }
+.pub-list li { border-top: 1px solid var(--line); padding-top: 1em; }
+.pub-list strong { font-weight: 750; white-space: nowrap; }
 
 /* Keep wide AHP comparison matrices scrollable within the survey. */
 .survey { max-width: 68rem; }
