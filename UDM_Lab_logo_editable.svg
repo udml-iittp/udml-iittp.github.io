@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <rect id="paper" x="0" y="0" width="1254" height="1254" fill="#FFFFFF"/>
+
+  <title id="title">UDM Lab — Urban Dynamics and Mobility Lab</title>
+  <desc id="desc">UDM Lab logo. Four-part urban systems emblem with black and gray components and a red decision point. Compact UDM Lab wordmark; Urban Dynamics and Mobility Lab and Indian Institute of Technology Tirupati appear at equal 54px font sizes.</desc>
+  <defs>
+    <linearGradient id="charcoal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#252629"/><stop offset="1" stop-color="#1f2022"/></linearGradient>
+  </defs>
+  <!-- EMBLEM: four urban subsystems; intentionally independent and directly editable -->
+  <g id="emblem" aria-label="Urban system emblem" transform="matrix(1.127,0,0,1.060,-79.5,-11.5)">
+    <g id="subsystems" stroke="none">
+      <path id="northwest-charcoal" fill="#242528" d="M 428,180 H 486 C 554,180 612,241 612,311 L 612,451 C 599,430 578,418 553,410 C 480,387 429,315 428,253 Z"/>
+      <path id="northeast-light-gray" fill="#BFC0C2" d="M 874,226 V 315 C 874,400 797,488 715,488 H 637 V 402 C 637,301 731,226 813,226 Z"/>
+      <path id="southwest-medium-gray" fill="#929395" d="M 369,446 H 474 C 550,446 604,499 604,565 V 672 H 505 C 438,672 369,612 369,546 Z"/>
+      <path id="southeast-red" fill="#DC0E25" d="M 649,514 C 670,529 694,532 741,532 C 816,532 870,591 870,662 V 733 H 792 C 704,733 637,662 637,572 V 535 Z"/>
+    </g>
+    <!-- black movement/inference axes; tapered termini preserve the original design -->
+    <g id="inference-axes" fill="#232427">
+      <path id="north-axis" d="M 624,80 L 626.8,468 H 621.8 Z"/>
+      <path id="west-axis" d="M 243,425.8 L 527,425.8 C 561,425.8 590,440 608.7,471.6 L 604.6,475.1 C 583.5,447.1 560,431.1 526,431.1 H 243 Z"/>
+      <path id="southwest-axis" d="M 461,355 L 466.3,359.5 V 773 L 463.8,774 L 461,355 Z"/>
+    </g>
+    <!-- activation and diffusion: two red direction lines lead to one red subsystem -->
+    <g id="transformation" fill="#E00923">
+      <path id="east-axis" d="M 652.5,500.8 H 1009 L 975,505.8 H 652.5 Z"/>
+      <path id="south-axis" d="M 621,527 H 627 V 761 L 624,816 Z"/>
+      <circle id="decision-node" cx="624" cy="500" r="23.5" stroke="#FFFFFF" stroke-width="5"/>
+    </g>
+  </g>
+  <!-- All of the following are actual editable text elements, not images. -->
+  <g id="lab-wordmark" fill="#202124" text-rendering="geometricPrecision">
+    <text x="244" y="1007" font-family="Inter, Arial, sans-serif" font-size="186" font-weight="800" fill="#202124">UDM</text><text x="699" y="1007" font-family="Inter, Arial, sans-serif" font-size="175" font-weight="500" fill="#202124">Lab</text></g>
+  <g id="institutional-lines" text-rendering="geometricPrecision">
+    <text x="627" y="1080" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#202124" letter-spacing="2.5" text-anchor="middle">Urban Dynamics and Mobility Lab</text><path d="M 573,1106 H 681" fill="none" stroke="#E00923" stroke-width="5.5"/><text x="627" y="1173" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#202124" letter-spacing="0" text-anchor="middle">Indian Institute of Technology <tspan fill="#E00923">Tirupati</tspan></text></g>
+</svg>
