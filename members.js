@@ -147,7 +147,17 @@ dialog.addEventListener('click', event => {
 const revision = new URL(document.currentScript.src).search;
 fetch('members.json' + revision)
   .then(response => response.json())
-  .then(render)
+  .then(data => {
+    render(data);
+    // Resolve profile links after the directory has loaded.
+    const id = location.hash.slice(1);
+    const card = Array.from(directory.querySelectorAll('[data-member]'))
+      .find(button => button.dataset.member === id);
+    if (card) {
+      card.scrollIntoView({block: 'center'});
+      card.click();
+    }
+  })
   .catch(() => {
     directory.textContent = 'The directory could not load. Please refresh the page or ';
     add(directory, 'a', 'contact the lab').href = 'contacts.html';
