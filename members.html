@@ -1,10 +1,13 @@
+---
+layout: none
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>People | UDM Lab, IIT Tirupati</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v={{ site.github.build_revision }}" />
   <link rel="icon" type="image/svg+xml" href="logo-symbol.svg">
 </head>
 <body>
@@ -29,7 +32,7 @@
   <main class="wrap article people" id="content">
     <h1>People</h1>
     <div id="directory">
-      <noscript>Enable JavaScript to browse profiles or <a href="members.json">read the directory data</a>.</noscript>
+      <noscript>Enable JavaScript to browse profiles or <a href="members.json?v={{ site.github.build_revision }}">read the directory data</a>.</noscript>
     </div>
   </main>
   <dialog id="profile" aria-labelledby="profile-name">
@@ -38,7 +41,7 @@
       <div id="details"></div>
     </div>
   </dialog>
-  <script src="members.js" defer></script>
+  <script src="members.js?v={{ site.github.build_revision }}" defer></script>
 
   <footer>
     <div class="wrap">

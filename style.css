@@ -158,7 +158,7 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.035em; }
 }
 
 /* People */
-.article.people { max-width: 64rem; }
+.article.people { max-width: 64rem; --portrait: 12rem; }
 .people section { border-top: 1px solid var(--line); padding-block: 2rem 3.75rem; }
 .people section:last-child { padding-bottom: 0; }
 .people h2 { margin: 0 0 1.6rem; }
@@ -225,9 +225,9 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.035em; }
   gap: clamp(1rem, 3vw, 2rem);
   width: min(100%, 44rem);
 }
-:is(#faculty,#staff) img { width: 30%; max-width: 12rem; }
+.roster:not(.compact) .person img { width: var(--portrait); flex: none; }
 #lifetime .person { background: var(--wash); border-left: 3px solid var(--red); max-width: 34rem; padding-right: 1rem; }
-#lifetime img { width: 26%; max-width: 8rem; }
+
 .compact { row-gap: 1.25rem; }
 .compact .person { flex-direction: row; align-items: center; gap: .8rem; }
 .compact img { width: 3.6rem; }
@@ -276,7 +276,8 @@ html:has(#profile[open]) { overflow: hidden; }
   .compact { gap: 1rem; }
   .people section { padding-block: 1.5rem 2.5rem; }
   :is(#faculty,#staff) .person, .profile-heading { flex-direction: column; align-items: start; }
-  :is(#faculty,#staff) img { width: 100%; max-width: none; }
+  .article.people { --portrait: 9rem; }
+  #lifetime .person { flex-direction: column; align-items: start; padding: 1rem; }
   #profile .profile-heading img { width: 60%; }
   #lifetime strong { font-size: 1.05rem; }
 }

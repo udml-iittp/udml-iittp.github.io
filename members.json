@@ -37,7 +37,8 @@
       "research": "Disability and Accessibility: Public Policy",
       "enrolment": "2023",
       "hobbies": "Badminton, Gym, Community involvement",
-      "phdTitle": "Accessibility for Persons with Disabilities: Interplay between Barriers, Support Systems, and Policies"
+      "phdTitle": "Accessibility for Persons with Disabilities: Interplay between Barriers, Support Systems, and Policies",
+      "keywords": "Disability, accessibility, support systems, public policy"
     },
     {
       "id": "vijaya",
@@ -57,7 +58,8 @@
       "research": "Sustainable Transport Policy",
       "enrolment": "2025",
       "hobbies": "Sunset rides, Filmmaking, Outdoor workout",
-      "phdTitle": "Trade off between agency and emissions in urban transportation."
+      "phdTitle": "Trade off between agency and emissions in urban transportation.",
+      "keywords": "Urban transport, agency, emissions"
     },
     {
       "id": "niraj",
@@ -72,7 +74,8 @@
       "research": "Urban and Regional Planning",
       "enrolment": "2025",
       "hobbies": "Painting, Reading books on non-dualism and human evolution",
-      "phdTitle": "Decision-Making under Risk and Uncertainty: A Behavioural Perspective on Urban Disaster Management"
+      "phdTitle": "Decision-Making under Risk and Uncertainty: A Behavioural Perspective on Urban Disaster Management",
+      "keywords": "Decision-making, risk, uncertainty, urban disaster management"
     },
     {
       "id": "sanchita",
@@ -87,7 +90,8 @@
       "enrolment": "2025",
       "hobbies": "Exploring cuisines, Listening to music",
       "photo": "portraits/sanchita.webp",
-      "phdTitle": "A Multimodal Data-Driven Framework for Assessing Urban Social Infrastructure Accessibility and Quality"
+      "phdTitle": "A Multimodal Data-Driven Framework for Assessing Urban Social Infrastructure Accessibility and Quality",
+      "keywords": "Social infrastructure, accessibility, quality, multimodal data"
     },
     {
       "id": "somali",
@@ -101,7 +105,8 @@
       },
       "research": "Urban Planning and Policies",
       "enrolment": "2025",
-      "phdTitle": "Understanding the Spatial Dynamics of Talent Attraction and Retention in Emerging Urban Centres"
+      "phdTitle": "Understanding the Spatial Dynamics of Talent Attraction and Retention in Emerging Urban Centres",
+      "keywords": "Talent attraction, retention, emerging urban centres"
     },
     {
       "id": "radhika",
@@ -272,7 +277,8 @@
         "doctoral"
       ],
       "project": "arg",
-      "research": "Behavioural nudging and sustainable mobility"
+      "research": "Behavioural nudging and sustainable mobility",
+      "keywords": "Behavioural nudging, sustainable mobility"
     },
     {
       "id": "lohitha",

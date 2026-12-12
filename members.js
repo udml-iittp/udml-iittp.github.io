@@ -29,7 +29,7 @@ function portrait(parent, member, lazy = false, src = member.photo || member.gal
     image.onerror = null;
     image.src = fallback;
   };
-  image.src = src || fallback;
+  image.src = src ? src + revision : fallback;
   return image;
 }
 
@@ -39,7 +39,7 @@ function gallery(member) {
   member.gallery.forEach((src, i) => {
     const item = add(strip, src ? 'a' : 'span');
     if (src) {
-      item.href = src;
+      item.href = src + revision;
       item.target = '_blank';
       item.rel = 'noopener';
       item.setAttribute('aria-label', 'Open larger photo ' + (i + 1) + ' in a new tab');
@@ -78,7 +78,7 @@ function openProfile(member, role, project) {
   if (supervisor) field(supervisor.label, supervisor.name, supervisor.url);
   if (project) {
     field('Project affiliation', 'Under the ' + project.affiliation);
-    if (project.theme !== member.research) field('Research theme', project.theme);
+    if (member.research && project.theme !== member.research) field('Research theme', project.theme);
     field('Funded project', project.title, project.url);
   }
   field('Hobbies', member.hobbies);
@@ -122,13 +122,19 @@ function render({members, projects}) {
       add(info, 'strong', member.name);
       if (!compact) {
         add(info, 'span', role, 'role');
-        const intro = member.phdTitle || member.affiliation || project?.theme || (id !== 'lifetime' && member.research);
+        const intro = id === 'staff' ? project?.title
+          : id === 'doctoral' ? member.keywords || member.research
+          : member.affiliation || (id !== 'lifetime' && member.research);
         if (intro) add(info, 'span', intro);
         if (project) add(info, 'span', 'Under the ' + project.affiliation, 'grant');
       }
       card.onclick = () => {
         card.focus({preventScroll:true});
-        openProfile(member, role, project);
+        // Keep academic details in the alumni profile for dual memberships.
+        const profile = id === 'staff' && project
+          ? {id: member.id, name: member.name, photo: member.photo}
+          : member;
+        openProfile(profile, role, project);
       };
     }
   }
@@ -139,7 +145,8 @@ dialog.addEventListener('click', event => {
   if (event.target === dialog) dialog.close();
 });
 
-fetch('members.json')
+const revision = new URL(document.currentScript.src).search;
+fetch('members.json' + revision)
   .then(response => response.json())
   .then(render)
   .catch(() => {
