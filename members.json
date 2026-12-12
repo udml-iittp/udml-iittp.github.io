@@ -1,0 +1,322 @@
+{
+  "projects": {
+    "arg": {
+      "affiliation": "ANRF Advanced Research Grant (ARG)",
+      "theme": "Behavioural nudging and sustainable mobility",
+      "title": "System-Aware Nudging for Sustainable Transport: Dynamic Human Behaviour in Networked Mobility System"
+    },
+    "pmecrg": {
+      "affiliation": "ANRF Prime Minister Early Career Research Grant (PMECRG)",
+      "theme": "Driver behaviour, stress and learning",
+      "title": "Real-Time Driver Fatigue Detection Using Wearable and Behavioural Data: A Novel Instance-Based Learning Framework for Road Safety"
+    }
+  },
+  "members": [
+    {
+      "id": "varun",
+      "name": "Varun Varghese",
+      "categories": [
+        "faculty"
+      ],
+      "photo": "portraits/varun.webp",
+      "links": {
+        "Faculty profile": "https://old.iittp.ac.in/dr-varun-varghese"
+      },
+      "affiliation": "Department of Humanities and Social Sciences\nIndian Institute of Technology Tirupati"
+    },
+    {
+      "id": "raajkamal",
+      "name": "Raajkamal G",
+      "categories": [
+        "doctoral"
+      ],
+      "photo": "portraits/raajkamal.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/g-raaj-kamal-5669001a9/"
+      },
+      "research": "Disability and Accessibility: Public Policy",
+      "enrolment": "2023",
+      "hobbies": "Badminton, Gym, Community involvement",
+      "phdTitle": "Accessibility for Persons with Disabilities: Interplay between Barriers, Support Systems, and Policies"
+    },
+    {
+      "id": "vijaya",
+      "name": "Vijaya Padmakar V",
+      "categories": [
+        "doctoral"
+      ],
+      "photo": "portraits/vijaya.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/vijaya-padmakar-v-043b24b5/"
+      },
+      "supervisor": {
+        "label": "Co-supervisor",
+        "name": "Prof. B. Krishna Prapoorna",
+        "url": "https://old.iittp.ac.in/dr-b-krishna-prapoorna"
+      },
+      "research": "Sustainable Transport Policy",
+      "enrolment": "2025",
+      "hobbies": "Sunset rides, Filmmaking, Outdoor workout",
+      "phdTitle": "Trade off between agency and emissions in urban transportation."
+    },
+    {
+      "id": "niraj",
+      "name": "Niraj Kumar",
+      "categories": [
+        "doctoral"
+      ],
+      "photo": "portraits/niraj.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/niraj-kumar-36420b29a/"
+      },
+      "research": "Urban and Regional Planning",
+      "enrolment": "2025",
+      "hobbies": "Painting, Reading books on non-dualism and human evolution",
+      "phdTitle": "Decision-Making under Risk and Uncertainty: A Behavioural Perspective on Urban Disaster Management"
+    },
+    {
+      "id": "sanchita",
+      "name": "Sanchita Bhattacharya",
+      "categories": [
+        "doctoral"
+      ],
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/sanchitabhattacharya/"
+      },
+      "research": "Regional Planning, SDG, Environmental Studies, Blue Carbon Stocks",
+      "enrolment": "2025",
+      "hobbies": "Exploring cuisines, Listening to music",
+      "photo": "portraits/sanchita.webp",
+      "phdTitle": "A Multimodal Data-Driven Framework for Assessing Urban Social Infrastructure Accessibility and Quality"
+    },
+    {
+      "id": "somali",
+      "name": "Somali Singh",
+      "categories": [
+        "doctoral"
+      ],
+      "photo": "portraits/somali.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/somali-singh-539a01287/"
+      },
+      "research": "Urban Planning and Policies",
+      "enrolment": "2025",
+      "phdTitle": "Understanding the Spatial Dynamics of Talent Attraction and Retention in Emerging Urban Centres"
+    },
+    {
+      "id": "radhika",
+      "name": "Radhika Pandey",
+      "categories": [
+        "staff",
+        "alumni"
+      ],
+      "photo": "portraits/radhika.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/radhika-pandey-59732320a/"
+      },
+      "graduation": 2026,
+      "research": "Behavioural Economics, Gender, Urban Planning",
+      "enrolment": "2024",
+      "hobbies": "Travel, Dance, Photography",
+      "project": "pmecrg"
+    },
+    {
+      "id": "yogita",
+      "name": "Yogita",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/yogita.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/yogita-parmar/"
+      },
+      "graduation": 2026,
+      "research": "Social and Behaviour Change, Sustainability",
+      "enrolment": "2024",
+      "hobbies": "Learning foreign languages, Playing ukulele, Reading books, Cooking"
+    },
+    {
+      "id": "balaji",
+      "name": "Balaji K",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/balaji.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/balaji-kannan-3162891a1/"
+      },
+      "graduation": 2026,
+      "supervisor": {
+        "label": "Co-supervisor",
+        "name": "Dr. Arvind Kumar Pandey",
+        "url": "https://old.iittp.ac.in/dr-arvind-kumar-pandey"
+      },
+      "research": "Intersection of Law and Public Policy for Good Governance",
+      "enrolment": "2024",
+      "hobbies": "Melophile, Travelling long distances, Writing poetry, Photography"
+    },
+    {
+      "id": "mehak",
+      "name": "Mehak Chaudhary",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/mehak.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/mehak-chaudhary-b56236243/"
+      },
+      "graduation": 2026,
+      "supervisor": {
+        "label": "Co-supervisor",
+        "name": "Dr. Arvind Kumar Pandey",
+        "url": "https://old.iittp.ac.in/dr-arvind-kumar-pandey"
+      },
+      "research": "ESG, Climate Change, Sustainability",
+      "enrolment": "2024",
+      "hobbies": "Reading books, Listening songs, Gardening"
+    },
+    {
+      "id": "anshu",
+      "name": "Anshu Kalkal",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/anshu.webp",
+      "graduation": 2026,
+      "supervisor": {
+        "label": "Main supervisor",
+        "name": "Dr. Arvind Kumar Pandey",
+        "url": "https://old.iittp.ac.in/dr-arvind-kumar-pandey"
+      },
+      "research": "Climate Resilient City Planning, Urban Energy Transition",
+      "enrolment": "2024",
+      "hobbies": "Travelling, Music, Reading Books, Painting"
+    },
+    {
+      "id": "ayush",
+      "name": "Ayush Katiyar",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/ayush.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/ayush-katiyar8367/"
+      },
+      "graduation": 2026,
+      "supervisor": {
+        "label": "Main supervisor",
+        "name": "Dr. Arvind Kumar Pandey",
+        "url": "https://old.iittp.ac.in/dr-arvind-kumar-pandey"
+      },
+      "research": "Carbon Taxation, Climate Finance, Sustainability Transitions",
+      "enrolment": "2024",
+      "hobbies": "Historical Documentaries, Sketching, DIY Crafts, Learning French"
+    },
+    {
+      "id": "lalitha",
+      "name": "Lalitha Sowmya Chintalapudi",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/lalitha.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/lalithasowmya/"
+      },
+      "graduation": 2025,
+      "research": "Behavioral Dynamics in Waste Management"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Lakshmi Narayana B",
+      "categories": [
+        "alumni"
+      ],
+      "photo": "portraits/lakshmi.webp",
+      "links": {
+        "LinkedIn": "https://www.linkedin.com/in/lakshmi-narayana-b-9b441620b/"
+      },
+      "graduation": 2025,
+      "supervisor": {
+        "label": "Co-supervisor",
+        "name": "Dr. Rahul A. Sirohi",
+        "url": "https://old.iittp.ac.in/dr-rahul-a-sirohi"
+      },
+      "research": "Open Transit Data for Accessibility Analysis"
+    },
+    {
+      "id": "shreyash",
+      "name": "Shreyash Kashyap",
+      "categories": [
+        "interns"
+      ],
+      "photo": "portraits/shreyash.webp",
+      "affiliation": "Department of Economics, Gauhati University",
+      "period": "Summer of 2025",
+      "research": "Disaster Management"
+    },
+    {
+      "id": "charan",
+      "name": "Charan Tej",
+      "categories": [
+        "interns"
+      ],
+      "photo": "portraits/charan.webp",
+      "affiliation": "School of Planning and Architecture, Vijayawada",
+      "period": "Summer of 2025",
+      "research": "Transportation and Mobility Analysis"
+    },
+    {
+      "id": "sirangi",
+      "name": "Sirangi Ruthwick",
+      "categories": [
+        "doctoral"
+      ],
+      "project": "arg",
+      "research": "Behavioural nudging and sustainable mobility"
+    },
+    {
+      "id": "lohitha",
+      "name": "Lohitha Banothu",
+      "categories": [
+        "masters"
+      ],
+      "research": "Urban growth in border towns"
+    },
+    {
+      "id": "rinsha",
+      "name": "Rinsha Narayanan",
+      "categories": [
+        "masters"
+      ],
+      "photo": "portraits/rinsha.webp",
+      "research": "Gender, technology, and time use"
+    },
+    {
+      "id": "umang",
+      "name": "Umang Rastogi",
+      "categories": [
+        "masters"
+      ],
+      "research": "Financing Cities"
+    },
+    {
+      "id": "hana",
+      "name": "Hana Yamada Varghese",
+      "categories": [
+        "lifetime"
+      ],
+      "breed": "Labrador Retriever",
+      "bio": "Hana is a Labrador Retriever and the lab's most enthusiastic advocate for active mobility. A firm believer in the importance of daily walks, she reminds us that accessible, walkable and inclusive urban environments are essential not only for humans but also for their four-legged companions.\n\nHer research interests include pedestrian accessibility, canine-friendly public spaces, olfactory urban analytics and the relationship between walking and well-being. She conducts regular field observations, although her research methodology often involves frequent and unplanned stops.",
+      "research": "Walkability, active mobility, multispecies urbanism, canine-friendly cities and olfactory spatial analytics.",
+      "methods": "Participant observation, exploratory walking and scent-based spatial analysis.",
+      "hobbies": "Walking, exploring neighbourhoods and conducting extensive olfactory investigations.",
+      "tenure": "Lifetime.",
+      "gallery": [
+        "portraits/hana1.webp",
+        "portraits/hana2.webp",
+        "portraits/hana3.webp"
+      ],
+      "photo": "portraits/hana4.webp"
+    }
+  ]
+}
