@@ -7,23 +7,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <link rel="stylesheet" href="style.css"/>
   <style>
-    body { font-family: system-ui, Arial, sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 16px; }
-    header { display:flex; align-items:center; justify-content:space-between; margin-bottom: 12px; }
-    .site { display:flex; align-items:center; gap:10px; }
-    .site img { width:38px; height:38px; object-fit:cover; border-radius:6px; }
     h1, h2, h3 { margin: 0 0 8px 0; }
     .pill { font-size: .85rem; background:#eef2ff; border:1px solid #e5e7eb; border-radius:999px; padding:4px 10px; }
-    .card { border: 1px solid #e5e5e5; border-radius: 12px; padding: 16px; margin: 16px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.03); background:white; }
+    .card { border: 1px solid #e5e5e5;  padding: 16px; margin: 16px 0; background:white; }
     .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .row-3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:12px; }
     label { font-weight: 600; }
-    textarea, input[type="text"], input[type="email"], select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; }
+    textarea, input[type="text"], input[type="email"], select { width: 100%; padding: 8px; border: 1px solid #85868a; border-radius: 3px; }
     table { width: 100%; border-collapse: collapse; margin: 10px 0;}
     th, td { border: 1px solid #eee; padding: 6px 8px; text-align: center; font-size: 0.92rem; }
     th { background: #fafafa; }
-    .btn { cursor:pointer; border:1px solid #ddd; background:white; border-radius:10px; padding:8px 12px; }
+    .btn { cursor:pointer; border:1px solid #85868a; background:white; border-radius:3px; padding:8px 12px; }
     .btn:hover { background:#f9f9f9; }
-    .btn-primary { border-color:#3b82f6; }
+    .btn-primary { border-color:var(--red); }
     .btn-group { display:flex; gap:8px; flex-wrap:wrap; }
     .muted { color:#666 }
     .small { font-size: .9rem; }
@@ -31,43 +27,41 @@
     .ok { color:#15803d; font-weight:600; }
     .warn { color:#b45309; font-weight:600; }
     .mode-tabs { display:flex; gap:8px; }
-    .mode-btn { padding:8px 12px; border-radius:10px; border:1px solid #ddd; background:#fff; cursor:pointer; }
-    .mode-btn.active { background:#eef2ff; border-color:#c7d2fe; }
+    .mode-btn { padding:8px 12px; border-radius:3px; border:1px solid #85868a; background:#fff; cursor:pointer; }
+    .mode-btn.active { background:var(--ink); color:white; border-color:var(--ink); }
     .criteria-list { display:flex; flex-direction:column; gap:12px; }
-    .criterion { border:1px dashed #e5e7eb; border-radius:10px; padding:12px; }
+    .criterion { border:1px dashed #e5e7eb; border-radius:3px; padding:12px; }
     .crit-head { display:flex; gap:8px; align-items:center; }
     .sub-list { margin-top:10px; display:flex; flex-direction:column; gap:8px; }
     .sub-row { display:grid; grid-template-columns: 1fr auto; gap:8px; }
     .tag { display:inline-block; font-size: .85rem; background:#f1f5f9; padding:3px 8px; border-radius:999px; }
     canvas { max-width:100%; }
-    footer { margin: 24px 0; color:#666; font-size:0.85rem;}
-    nav ul { list-style:none; display:flex; gap:12px; margin:0; padding:0; }
-    nav a { text-decoration:none; }
     .hr { height:1px; background:#eee; margin:12px 0; }
   </style>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="icon" type="image/svg+xml" href="logo-symbol.svg">
 </head>
 <body>
-  <header>
-    <div class="site">
-      <img src="logo.JPG" alt="UDML Logo"/>
-      <div>
-        <div style="font-weight:700">Urban Dynamics &amp; Mobility Lab, IIT Tirupati</div>
-        <div class="small muted">AHP Weighting Survey</div>
-      </div>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="top">
+    <div class="wrap masthead">
+      <a class="identity" href="index.html">
+        <img src="logo-symbol.svg" width="66" height="63" alt="">
+        <span>Urban Dynamics &amp; Mobility Lab<small>IIT Tirupati</small></span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="members.html">Members</a>
+        <a href="publications.html">Publications</a>
+        <a href="resources.html" aria-current="location">Resources</a>
+        <a href="contacts.html">Contact</a>
+      </nav>
     </div>
-    <nav>
-      <ul>
-        <li><a href="index.html">About</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="members.html">Members</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="resources.html">Resources</a></li>
-        <li><a href="contacts.html">Contact</a></li>
-      </ul>
-    </nav>
   </header>
 
+  <main class="wrap survey" id="content">
+  <h2>AHP Weighting Survey</h2>
   <!-- MODE SWITCH -->
   <div class="card">
     <div class="mode-tabs">
@@ -84,17 +78,17 @@
 
     <div class="row">
       <div>
-        <label>Survey title</label>
+        <label for="d_title">Survey title</label>
         <input id="d_title" type="text" placeholder="e.g., Urban Flood Vulnerability (Criteria & Sub-criteria)"/>
       </div>
       <div>
-        <label>Model ID (short code)</label>
+        <label for="d_model">Model ID (short code)</label>
         <input id="d_model" type="text" placeholder="e.g., flood_v1"/>
       </div>
     </div>
 
     <div style="margin-top:12px;">
-      <label>Instructions (shown to respondents)</label>
+      <label for="d_instructions">Instructions (shown to respondents)</label>
       <textarea id="d_instructions" rows="3" placeholder="Compare each pair: which is more important, and by how much (Saaty 1–9)."></textarea>
     </div>
 
@@ -111,11 +105,11 @@
 
     <div class="row">
       <div>
-        <label>Config JSON (read-only)</label>
+        <label for="configPreview">Config JSON (read-only)</label>
         <textarea id="configPreview" rows="10" readonly></textarea>
       </div>
       <div>
-        <label>Shareable link</label>
+        <label for="sharelink">Shareable link</label>
         <input id="sharelink" type="text" readonly />
         <div class="btn-group" style="margin-top:8px;">
           <button class="btn btn-primary" onclick="makeLink()">Make link</button>
@@ -135,16 +129,16 @@
     <!-- Respondent & consent (required) -->
     <div class="row">
       <div>
-        <label>Respondent name <span style="color:#b91c1c">*</span></label>
+        <label for="resp_name">Respondent name <span style="color:#b91c1c">*</span></label>
         <input id="resp_name" type="text" placeholder="Your full name" required/>
       </div>
       <div>
-        <label>Email <span style="color:#b91c1c">*</span></label>
+        <label for="resp_email">Email <span style="color:#b91c1c">*</span></label>
         <input id="resp_email" type="email" placeholder="email@example.com" required/>
       </div>
     </div>
     <div style="margin-top:12px">
-      <label>Affiliation (optional)</label>
+      <label for="resp_affil">Affiliation (optional)</label>
       <input id="resp_affil" type="text" placeholder="Institution / Org"/>
     </div>
 
@@ -214,7 +208,7 @@
     </div>
   </section>
 
-  <footer>
+  <aside>
     <div class="card">
       <b>Saaty (1–9) scale quick guide</b>
       <div class="small">
@@ -223,6 +217,13 @@
       </div>
     </div>
     <p class="small muted">For multiple experts, aggregate pairwise matrices using entry-wise geometric mean, then recompute weights &amp; CR.</p>
+  </aside>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2025 Urban Dynamics and Mobility Lab, IIT Tirupati</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
 <script>
