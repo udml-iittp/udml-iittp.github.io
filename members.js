@@ -111,9 +111,8 @@ function render({members, projects}) {
         if (id === 'alumni') add(section, 'h3', 'MPP ' + cohort);
         grid = add(section, 'div', '', compact ? 'roster compact' : 'roster');
       }
-      const project = projects[member.project];
-      const staff = member.categories.includes('staff');
-      const role = id === 'alumni' ? 'MPP ' + cohort + (staff ? ' · Now Project Staff' : '') : designation;
+      const project = id === 'alumni' ? null : projects[member.project];
+      const role = id === 'alumni' ? 'MPP ' + cohort : designation;
       const card = add(grid, 'button', '', 'person');
       card.dataset.member = member.id;
       card.setAttribute('aria-haspopup', 'dialog');
