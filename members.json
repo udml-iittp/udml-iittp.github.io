@@ -287,7 +287,12 @@
       "categories": [
         "masters"
       ],
-      "research": "Urban growth in border towns"
+      "research": "Urban growth in border towns",
+      "supervisor": {
+        "label": "Co-supervisor",
+        "name": "Dr. Arvind Kumar Pandey",
+        "url": "https://old.iittp.ac.in/dr-arvind-kumar-pandey"
+      }
     },
     {
       "id": "rinsha",
@@ -305,7 +310,14 @@
       "categories": [
         "masters"
       ],
-      "research": "Financing Cities"
+      "research": "City finance",
+      "supervisor": {
+        "label": "Co-supervisor",
+        "name": "Dr. Arvind Kumar Pandey",
+        "url": "https://old.iittp.ac.in/dr-arvind-kumar-pandey"
+      },
+      "photo": "portraits/umang.webp",
+      "hobbies": "Reading poetry and philosophy, travelling and playing lawn tennis"
     },
     {
       "id": "hana",
