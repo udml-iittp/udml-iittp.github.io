@@ -274,6 +274,8 @@
     },
     {
       "id": "sirangi",
+      "photo": "portraits/ruthwick.jpeg",
+      "hobbies": "Playing chess, exploring technology",
       "name": "Sirangi Ruthwick",
       "categories": [
         "doctoral"
